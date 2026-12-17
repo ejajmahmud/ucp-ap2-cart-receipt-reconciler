@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ucp-ap2-cart-receipt-reconciler"
+version = "0.1.0"
+description = "Reconciles UCP/AP2 agentic checkout line items, tax/discount invariants, and signed cryptographic payment receipts"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+ucp-ap2-cart-receipt-reconciler = "ucp_ap2_cart_receipt_reconciler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ucp_ap2_cart_receipt_reconciler*"]
